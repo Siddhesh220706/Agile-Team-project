@@ -1,12 +1,12 @@
 # Agile-Team-project
 Mini project for Agile Practical
-#Agile Team Mini Project
+# Agile Team Mini Project
 This project is developed as part of an Agile Practical assignment to understand team collaboration and version control.
-##Team Members
+## Team Members
 -Student A
 -Student B
 -Student C
-##Tools Used
+## Tools Used
 -GitHub
-##Branching Stratergy
+## Branching Stratergy
 -main:Stable code
